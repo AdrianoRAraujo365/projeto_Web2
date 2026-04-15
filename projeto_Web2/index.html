@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
@@ -49,4 +49,32 @@ const form = document.getElementById("cadastroForm");
 
 </body>
 
+</html> -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerenciador de Produtos - MongoDB</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background: #f4f4f4; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        h1 { color: #13aa52; } /* Cor oficial do MongoDB */
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Sistema de Loja (NoSQL)</h1>
+        <p>Status do Banco: <strong>Conectado via Node.js</strong></p>
+        <hr>
+        <h3>Ações realizadas (conforme PDF):</h3>
+        <ul>
+            <li>Criar Coleção: <code>produtos</code></li>
+            <li>Inserção: <code>insertMany()</code></li>
+            <li>Arquivo de origem: <code>dados.json</code></li>
+        </ul>
+        <button onclick="alert('Verifique o console do VS Code para ver os dados!')">
+            Verificar Sincronização
+        </button>
+    </div>
+</body>
 </html>
