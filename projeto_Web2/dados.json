@@ -1,0 +1,9 @@
+[
+  { "nome": "Notebook", "preco": 3500.00, "categoria": "eletronicos" },
+  { "nome": "Mouse", "preco": 150.00, "categoria": "acessorios" }
+]
+
+[
+  { "nome": "Teclado", "preco": 200.00 },
+  { "nome": "Monitor", "preco": 900.00 }
+]);
